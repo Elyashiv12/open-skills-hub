@@ -1,0 +1,34 @@
+{
+  "seed_problems": [
+    "shipment delayed no update",
+    "ETA keeps changing",
+    "container stuck at port",
+    "customs clearance delay",
+    "missing bill of lading",
+    "missing commercial invoice shipment",
+    "packing list mismatch",
+    "delivery not received warehouse",
+    "freight forwarder not responding",
+    "carrier missed pickup",
+    "detention demurrage charges dispute",
+    "proof of delivery missing",
+    "manual shipment tracking in Excel",
+    "logistics follow up by email",
+    "invoice mismatch freight charges",
+    "3 way match logistics invoice",
+    "import export documentation errors",
+    "shipment exception management"
+  ],
+  "target_communities": [
+    "supplychain",
+    "logistics",
+    "FreightBrokers",
+    "warehouse",
+    "operations",
+    "smallbusiness",
+    "Entrepreneur",
+    "sysadmin",
+    "manufacturing",
+    "ecommerce"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Problem Discovery"
+  short_description: "Reddit pain discovery workflow"
+  default_prompt: "Use this skill to discover customer pain language, communities, personas, and search-query improvements from Reddit research."

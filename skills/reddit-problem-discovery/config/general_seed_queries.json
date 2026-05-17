@@ -1,0 +1,33 @@
+{
+  "seed_problems": [
+    "manual process",
+    "manual workflow",
+    "spreadsheet workaround",
+    "excel nightmare",
+    "takes too long",
+    "forgot to do",
+    "duplicate entry",
+    "wrong amount",
+    "doesn't sync",
+    "data doesn't match",
+    "manual reconciliation",
+    "approval process",
+    "missing documentation",
+    "expensive mistake",
+    "customer not billed",
+    "paid twice",
+    "workflow broken"
+  ],
+  "target_communities": [
+    "Accounting",
+    "smallbusiness",
+    "SaaS",
+    "Entrepreneur",
+    "Bookkeeping",
+    "FPandA",
+    "QuickBooks",
+    "Netsuite",
+    "Odoo",
+    "sysadmin"
+  ]
+}

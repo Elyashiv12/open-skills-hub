@@ -1,0 +1,26 @@
+{
+  "seed_problems": [
+    "pending billing",
+    "forgot to invoice",
+    "customer not billed",
+    "manual reconciliation",
+    "month end close Excel",
+    "duplicate vendor payment",
+    "paid invoice twice",
+    "bank feeds don't sync",
+    "invoice approval control",
+    "wrong price on invoice",
+    "unbilled revenue",
+    "manual journal entries"
+  ],
+  "target_communities": [
+    "Accounting",
+    "Netsuite",
+    "QuickBooks",
+    "Bookkeeping",
+    "FPandA",
+    "smallbusiness",
+    "SaaS",
+    "Odoo"
+  ]
+}
