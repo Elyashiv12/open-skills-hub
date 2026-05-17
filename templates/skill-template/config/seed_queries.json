@@ -1,0 +1,8 @@
+﻿{
+  "seed_problems": [
+    "example problem phrase"
+  ],
+  "target_communities": [
+    "exampleSubreddit"
+  ]
+}
