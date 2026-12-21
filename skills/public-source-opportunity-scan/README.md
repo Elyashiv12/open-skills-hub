@@ -2,6 +2,8 @@
 
 Python 3.10+; standard library only. Copy this whole directory into your agent project's skills directory. No accounts, credentials, provider or local setup are assumed.
 
+**Start a learning loop:** [Adaptive campaigns](references/adaptive-campaign.md). For a two-round synthetic demonstration, run `python examples/replay_adaptive.py` from this folder. It performs no network calls and leaves no campaign file behind.
+
 From this folder:
 
 ```bash
