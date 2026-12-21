@@ -14,6 +14,8 @@ ANGLES = {
         "workaround": ("how do you track", "using a spreadsheet", "manually check", "workaround", "what do you use"),
         "proof": ("what was the cost", "what did you do", "how many times", "who handles it"),
         "tool": ("what software do you use", "tool recommendation", "alternative to", "does anyone use"),
+        "customer-request": ("my customer asked", "please send an example", "looking for a recommendation"),
+        "peer-advice": ("any advice", "what would you do", "what do you recommend"),
         "counter": ("already solved", "works fine", "no longer an issue", "not worth paying for", "built in"),
     },
     "he": {
@@ -22,16 +24,18 @@ ANGLES = {
         "workaround": ("איך אתם עוקבים", "עושה באקסל", "בודק ידנית", "איך אתם עושים", "מה אתם משתמשים"),
         "proof": ("כמה זמן לקח", "כמה עלה", "כמה פעמים", "מי מטפל"),
         "tool": ("ממליצים על כלי", "באיזו תוכנה", "יש פתרון", "חלופה ל"),
+        "customer-request": ("הלקוח ביקש", "אפשר לשלוח דוגמה", "מחפש המלצה"),
+        "peer-advice": ("מה הייתם עושים", "יש טיפ", "על מה אתם ממליצים"),
         "counter": ("כבר פתרנו", "עובד מצוין", "אין בעיה", "לא שווה לשלם", "קיים במערכת"),
     },
 }
 FORMAL = {
-    "en": {"vocabulary":"disclosure", "incident":"impairment", "workaround":"controls", "proof":"financial statements", "tool":"policy", "counter":"no material impact"},
-    "he": {"vocabulary":"דיווח", "incident":"ירידת ערך", "workaround":"בקרות", "proof":"דוחות כספיים", "tool":"מדיניות", "counter":"ללא השפעה מהותית"},
+    "en": {"customer-request":"customer demand", "peer-advice":"industry practices", "vocabulary":"disclosure", "incident":"impairment", "workaround":"controls", "proof":"financial statements", "tool":"policy", "counter":"no material impact"},
+    "he": {"customer-request":"ביקוש לקוחות", "peer-advice":"נהוג בענף", "vocabulary":"דיווח", "incident":"ירידת ערך", "workaround":"בקרות", "proof":"דוחות כספיים", "tool":"מדיניות", "counter":"ללא השפעה מהותית"},
 }
-MODES = {"focused":["vocabulary","incident","workaround","counter","proof","tool"],
-         "radar":["vocabulary","incident","counter","workaround","proof","tool"],
-         "product":["tool","workaround","counter","incident","proof","vocabulary"]}
+MODES = {"focused":["vocabulary","incident","workaround","counter","proof","tool","customer-request","peer-advice"],
+         "radar":["vocabulary","incident","counter","workaround","proof","tool","customer-request","peer-advice"],
+         "product":["tool","workaround","counter","incident","proof","vocabulary","customer-request","peer-advice"]}
 USEFUL = frozenset({"firsthand","workaround","counterevidence"})
 LABELS = USEFUL | {"promotion","off-topic","duplicate","unavailable","background"}
 GOOD_ORIGINS = ("public","authorized-local")
@@ -143,7 +147,9 @@ def compose(config, state, limit):
                 for j,variant in enumerate([None]+terms):
                     site=sites[(ti + int(angle in ("workaround","counter","tool")))%len(sites)]
                     core=variant or config["topic"]
-                    phrase=' '.join(x for x in [f'site:{site}',f'"{core}"',
+                    # Explore relaxed topic matching in later variants without changing the source boundary.
+                    core_query=core if ti % 2 else f'"{core}"'
+                    phrase=' '.join(x for x in [f'site:{site}',core_query,
                         config.get("audience",""),config.get("market",""),f'"{tail}"'] if x)
                     if phrase.casefold() not in seen:
                         priority=prior-idx*.009-ti*.014 + (.065-min(j,10)*.002 if variant else 0)

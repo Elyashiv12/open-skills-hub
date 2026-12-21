@@ -11,7 +11,7 @@ python skills/facebook-public-pain-research/scripts/run.py --state campaign.json
 python skills/facebook-public-pain-research/scripts/run.py --state campaign.json plan --budget 8
 ```
 
-For a different source mix replace the launcher with `skills/public-source-opportunity-scan/scripts/adaptive_scan.py` and choose `--source facebook --source reddit --source forums` (or other profiles). Add `--language he`, `--mode radar` for broader discovery, or `--mode product` to assess existing tools and product-fit leads. Optionally provide up to 12 explicit `--term` aliases. For a plan, the budget is 2–24 and at least the number of configured sources. Include a counterexample and several source/angle combinations, not one successful-looking phrase repeated.
+For a different source mix replace the launcher with `skills/public-source-opportunity-scan/scripts/adaptive_scan.py` and choose `--source facebook --source reddit --source forums` (or other profiles). Add `--language he`, `--mode radar` for broader discovery, or `--mode product` to assess existing tools and product-fit leads. Optionally provide up to 12 explicit `--term` aliases. For a plan, the budget is 2–24 and at least the number of configured sources. Include a counterexample and several source/angle combinations (including real customer requests and peer-advice threads), not one successful-looking phrase repeated.
 
 ## Collect results (offline by default)
 
