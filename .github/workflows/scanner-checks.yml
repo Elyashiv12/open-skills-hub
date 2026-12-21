@@ -10,3 +10,5 @@ jobs:
       - run: python3 -B -m unittest discover -s skills/public-source-opportunity-scan/tests -v
       - working-directory: skills/public-source-opportunity-scan
         run: python3 -B scripts/scan.py --topic "synthetic workshop returns" --source facebook --import-file examples/synthetic-results.json --as-of 2026-06-01
+
+      - run: python3 -B skills/public-source-opportunity-scan/examples/replay_adaptive.py

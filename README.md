@@ -7,8 +7,8 @@ A public collection of ready-to-use AI skills for Codex and Claude Code.
 | Skill | Description | Path |
 |---|---|---|
 | reddit-problem-discovery | Reddit market/problem discovery pipeline with query optimization, intent scoring, and curation workflows. | skills/reddit-problem-discovery |
-| facebook-public-pain-research | Public Facebook group-post and page discovery, with evidence review. | [Open skill](skills/facebook-public-pain-research/SKILL.md) |
-| public-source-opportunity-scan | Source-aware query planner, offline import and opt-in SearXNG search for public candidates. | [Open skill](skills/public-source-opportunity-scan/SKILL.md) |
+| facebook-public-pain-research | Adaptive Facebook group-post and page research: generate, review and refine queries. | [Open skill](skills/facebook-public-pain-research/SKILL.md) |
+| public-source-opportunity-scan | Topic-specific adaptive campaigns, offline evidence review and opt-in public search. | [Open skill](skills/public-source-opportunity-scan/SKILL.md) |
 
 See full index: `docs/skills-index.md`
 

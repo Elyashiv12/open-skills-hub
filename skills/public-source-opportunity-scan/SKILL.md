@@ -5,6 +5,8 @@ description: Plan and triage public-source opportunity research across Facebook,
 
 # Public-source opportunity scan
 
+For a system that improves between rounds, use the [adaptive campaign](references/adaptive-campaign.md): generate queries from a topic, review original evidence, and use bounded feedback to rank and diversify the next queries. No private evidence is sent to a provider.
+
 1. Define one workflow, audience, geography, time window, and decision. Ask what existing tool/process would disprove the opportunity. Do not use names, customer records or secrets in queries.
 2. From [source playbook](references/source-playbook.md), choose 2–4 relevant source families. Start with one firsthand and one workaround/contradiction query per selected source. Add variants only to fill a documented evidence gap.
 3. Run [scan.py](scripts/scan.py) to print planned queries, import permitted search results, or query an explicitly approved SearXNG instance. Default is plan only; import does not send data anywhere.

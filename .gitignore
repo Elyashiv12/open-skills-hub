@@ -1,4 +1,4 @@
-﻿# Python cache
+# Python cache
 __pycache__/
 *.pyc
 
@@ -14,3 +14,7 @@ __pycache__/
 # OS/editor
 .DS_Store
 Thumbs.db
+
+# Local adaptive research campaign state (do not track)
+campaign*.json
+campaign*.json.lock
